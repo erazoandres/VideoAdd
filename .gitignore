@@ -2,3 +2,5 @@ ffmpeg_local/
 *.exe
 .venv
 __pycache__/
+.venv_min/
+build/
