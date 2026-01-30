@@ -1,4 +1,4 @@
 ffmpeg_local/
 *.exe
-node_modules/
-.env
+.venv
+__pycache__/
